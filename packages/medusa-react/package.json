@@ -19,10 +19,10 @@
     "node": ">=10"
   },
   "scripts": {
-    "build": "tsup src/index.ts",
+    "build": "node init && tsup src/index.ts",
     "prepare": "cross-env NODE_ENV=production yarn run build",
     "storybook": "start-storybook -p 6006 -s public",
-    "build-storybook": "build-storybook",
+    "build-storybook": "node init && build-storybook",
     "test": "echo \"Tests disabled temporarily\""
   },
   "peerDependencies": {
