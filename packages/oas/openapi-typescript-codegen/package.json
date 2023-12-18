@@ -20,7 +20,7 @@
   "license": "MIT",
   "scripts": {
     "prepare": "cross-env NODE_ENV=production yarn run release",
-    "build": "rollup --config --environment NODE_ENV:development",
+    "build": "node init && rollup --config --environment NODE_ENV:development",
     "release": "rollup --config --environment NODE_ENV:production",
     "test": "jest src --passWithNoTests"
   },
