@@ -13,7 +13,7 @@
   },
   "scripts": {
     "test": "jest",
-    "build": "rimraf dist && tsc --build",
+    "build": "node init && rimraf dist && tsc --build",
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
     "watch": "tsc --watch"
   },
