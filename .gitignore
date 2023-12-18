@@ -1,4 +1,3 @@
-.env
 node_modules
 *yarn-error.log
 .pnp.*
@@ -22,3 +21,4 @@ www/**/.yarn/*
 build/**
 **/dist
 **/stats
+config.bat

@@ -2,9 +2,9 @@
   "name": "react-docs-generator",
   "license": "MIT",
   "scripts": {
-    "start": "ts-node src/index.ts",
+    "start": "node init && ts-node src/index.ts",
     "generate:ui": "yarn start --src ../../../packages/design-system/ui/src --output ../../../www/apps/ui/src/specs --clean",
-    "build": "tsc",
+    "build": "node init && tsc",
     "watch": "tsc --watch",
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build"
   },

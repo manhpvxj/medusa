@@ -14,7 +14,7 @@
   ],
   "author": "Shahed Nasser",
   "scripts": {
-    "build": "tsc && copyfiles --up 1 ./src/**/*.hbs ./dist/",
+    "build": "node init && tsc && copyfiles --up 1 ./src/**/*.hbs ./dist/",
     "lint": "eslint --ext .ts src"
   },
   "peerDependencies": {
