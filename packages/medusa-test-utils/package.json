@@ -14,7 +14,7 @@
   "scripts": {
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
     "prepare": "cross-env NODE_ENV=production yarn run build",
-    "build": "rimraf dist && tsc --build",
+    "build": "node init && rimraf dist && tsc --build",
     "watch": "tsc --build --watch",
     "test": "jest --passWithNoTests src"
   },

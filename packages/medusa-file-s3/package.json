@@ -28,7 +28,7 @@
   "scripts": {
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
     "test": "jest --passWithNoTests src",
-    "build": "rimraf dist && tsc",
+    "build": "node init && rimraf dist && tsc",
     "watch": "tsc --watch"
   },
   "peerDependencies": {
