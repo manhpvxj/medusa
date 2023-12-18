@@ -31,7 +31,7 @@
   },
   "scripts": {
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
-    "build": "rimraf dist && tsc --build",
+    "build": "node init && rimraf dist && tsc --build",
     "watch": "tsc --build --watch",
     "test": "exit 0"
   }

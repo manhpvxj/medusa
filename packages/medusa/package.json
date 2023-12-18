@@ -41,7 +41,7 @@
   "scripts": {
     "watch": "tsc --build --watch",
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
-    "build": "rimraf dist && tsc --build",
+    "build": "node init && rimraf dist && tsc --build",
     "serve": "node dist/app.js",
     "test": "jest --runInBand --bail --detectOpenHandles --forceExit"
   },

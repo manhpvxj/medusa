@@ -8,10 +8,10 @@
     ]
   },
   "scripts": {
-    "build": "turbo run build",
-    "build:docs": "turbo run build --filter=docs",
-    "start": "turbo run start:monorepo",
-    "dev": "turbo run dev:monorepo",
+    "build": "node init && turbo run build",
+    "build:docs": "node init && turbo run build --filter=docs",
+    "start": "node init && turbo run start:monorepo",
+    "dev": "node init && turbo run dev:monorepo",
     "lint": "turbo run lint",
     "lint:content": "turbo run lint:content"
   },

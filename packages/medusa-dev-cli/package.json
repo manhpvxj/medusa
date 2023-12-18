@@ -44,7 +44,7 @@
   "scripts": {
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
     "test": "jest --passWithNoTests",
-    "build": "tsc",
+    "build": "node init && tsc",
     "watch": "tsc --watch"
   },
   "engines": {
